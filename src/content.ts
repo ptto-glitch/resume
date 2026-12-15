@@ -24,6 +24,7 @@ export const site = {
 export const links = {
   email: "phudit.tor@gmail.com",
   linkedin: "https://www.linkedin.com/in/phudit-torsricharoen-b898183a9",
+  github: "https://github.com/ptto-glitch",
 };
 
 export const about = {
@@ -106,8 +107,8 @@ export const projects: {
   {
     title: "Godot Game", // TODO: real name
     description:
-      "A 2.5D roguelike I'm currently developing. You play a raccoon chef trying to restore his master's scripture and save the world from gluttonous evil monsters called the Voidmaws.",
-    image: "", // TODO: add a screenshot, e.g. "/projects/game.png"
+      "A 2.5D roguelike I'm currently developing. You play as a raccoon chef trying to restore his master's scripture and save the world from gluttonous evil monsters called the Voidmaws.",
+    image: "/Gameplay.png",
     tags: ["Godot", "GDScript", "Roguelike", "2.5D", "Game design"],
     code: "",
     demo: "",

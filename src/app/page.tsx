@@ -330,6 +330,7 @@ function Contact() {
             </a>
             {[
               { label: "LinkedIn ↗", href: links.linkedin },
+              { label: "GitHub ↗", href: links.github },
             ].map((l) => (
               <a
                 key={l.label}
