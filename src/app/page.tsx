@@ -329,7 +329,6 @@ function Contact() {
               Send an email ↗
             </a>
             {[
-              { label: "Résumé ↓", href: links.resume },
               { label: "LinkedIn ↗", href: links.linkedin },
             ].map((l) => (
               <a

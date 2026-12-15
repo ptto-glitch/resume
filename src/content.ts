@@ -18,13 +18,12 @@ export const site = {
   status: "Open to internships",
   location: "Thailand",
   timeZone: "Asia/Bangkok",
-  photo: "/me.jpg", // cropped from your résumé — replace public/me.jpg to change it
+  photo: "/me.png", // replace public/me.png to change it
 };
 
 export const links = {
   email: "phudit.tor@gmail.com",
   linkedin: "https://www.linkedin.com/in/phudit-torsricharoen-b898183a9",
-  resume: "/resume.pdf",
 };
 
 export const about = {
@@ -34,7 +33,7 @@ export const about = {
   stats: [
     { value: "3.12", label: "GPA" },
     { value: "7.0", label: "IELTS-equivalent English" },
-    { value: "100+", label: "Hours in tech" },
+    { value: "400+", label: "Hours in tech" },
   ],
 };
 
